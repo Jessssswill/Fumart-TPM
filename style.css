@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Zen Kaku Gothic Antique', sans-serif;
+}
+
+:root {
+    --primary-light: #8FCEF5;
+    --primary-dark: #4986DB;
+    --base-black: #212121;
+    --secondary-grey: #616161;
+}
+
+body{
+    background-image: url('./assets/vivid-blurred-colorful-wallpaper-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.top-right-btn {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    background: transparent;
+    border: 1px solid var(--base-black);
+    padding: 10px 30px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+.top-right-btn:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 1300px;
+    height: 75vh;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    overflow: hidden;
+}
+
+.left-panel {
+    width: 50%;
+    background-color: #8FCEF5; 
+    position: relative;
+    overflow: hidden;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+
+    
+}
+
+.hero-image {
+    width: 108%;
+    height: 106%;
+    /* object-fit: cover; */
+    object-position: center bottom;
+    transform: scale(1.065);
+    transform-origin: 128% center;
+}
+
+.right-panel {
+    width: 50%;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 48px;
+    color: var(--primary-light);
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.input-group {
+    border: 1px solid var(--base-black);
+    padding: 8px 12px;
+    margin-bottom: 0px;
+    margin-top: -1px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    position: relative;
+    z-index: 1;
+}
+
+.input-group:first-of-type{
+    margin-top: 0;
+}
+
+.input-group label {
+    font-size: 11px;
+    color: var(--secondary-grey);
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: var(--base-black);
+    width: 100%;
+    background: transparent;
+}
+
+::placeholder {
+    color: #ccc;
+}
+
+.input-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-wrapper i {
+    color: #ccc;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.checkbox-group {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 11px;
+    color: var(--secondary-grey);
+}
+
+.checkbox-group input {
+    margin-right: 20px;
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: var(--base-black);
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 13px;
+    color: var(--base-black);
+    position: relative;
+}
+
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-btn {
+   
+    border: none;
+    outline: none;
+    background: white;
+    padding: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.social-btn:hover {
+    border-color: var(--primary-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.social-btn img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.copyright {
+    position: absolute;
+    bottom: 10px;
+    font-size: 11px;
+    color: var(--secondary-grey);
+    text-align: center;
+    width: 100%;
+}
